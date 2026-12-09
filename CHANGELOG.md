@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.4.1](https://github.com/cxrlos/linear-rat/compare/v0.4.0...v0.4.1) - 2026-12-09
+
+### Fixed
+
+- *(deps)* replace yanked crates and patch serde_json advisories ([#156](https://github.com/cxrlos/linear-rat/pull/156))
+
 ## [0.4.0](https://github.com/cxrlos/linear-rat/compare/v0.3.0...v0.4.0) - 2026-11-23
 
 ### Added
